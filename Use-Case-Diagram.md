@@ -1,0 +1,1 @@
+You can view the use case diagram via clicking [here](https://drive.google.com/file/d/1pN43dgkTW5MSFMuv3bbEoXujuxPamqiU/view?usp=drive_link).
