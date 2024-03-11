@@ -11,11 +11,11 @@ About me: Professor Emre Can is a distinguished faculty member of the Computer E
 
 ## Story
 
-Proffessor Can wants to take a break from his overwhelming work schedule and participate in the table tennis tournament that is planned for the next week in the his department. He knows that this is a great chance to relax and chill with his colleagues. He informs the Discord server admin that he wants to register for the upcoming season. After the registration period, he is ready to enjoy the channel!
+Professor Can wants to take a break from his overwhelming work schedule and participate in the table tennis tournament that is planned for the next week in the his department. He knows that this is a great chance to relax and chill with his colleagues. He informs the Discord server admin that he wants to register for the upcoming season. After the registration period, he is ready to enjoy the channel!
 
 ## Goals
 
-Proffessor Can wants not only join matches but also likes to make use of the magic-related features of the channel. Further, he has a favorite colleague that he believes to be the champion this season so he wants to bet on him. There is also a slight chance that he might have to reschedule his upcoming match next week. 
+Professor Can wants not only join matches but also likes to make use of the magic-related features of the channel. Further, he has a favorite colleague that he believes to be the champion this season so he wants to bet on him. There is also a slight chance that he might have to reschedule his upcoming match next week. 
 
 ## Preconditions
 
