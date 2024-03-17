@@ -29,7 +29,8 @@ Professor Can wants not only join matches but also likes to make use of the magi
 * He lists all the spells that are made on that match. 
 * He notices one of his friend got more magic than the other, and decides to spell the other friend
 * He uses the appropriate command to make a spell, by specifying the match and the person.
-* While doing so he comes across with a notification on an upcoming match.
+* The creator of the spell receives a royalty payment from Emre.
+* After casting the spell, he comes across with a notification on an upcoming match.
 * He decides to bet on Ercan, a fellow of his, 10 token.
 * He gets a call from his wife on an event tomorrow night, and decides to reschedule his match on another date.
 * He creates an update request (with the appropriate command) specifying the reason, and a new date.
